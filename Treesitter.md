@@ -1,0 +1,20 @@
+
+- python
+- lua
+- go
+- jsdoc
+- php
+- latex
+- css
+- regex
+- svelte
+- c
+- bash
+- yaml
+- html
+- tsx
+- dockerfile
+- rust
+- toml
+- javascript
+- java
