@@ -1,0 +1,63 @@
+#### Black
+
+Make sure you have Python
+
+```
+pip install black
+```
+
+#### Stylua
+
+Make sure you have Rust
+
+```
+cargo install stylua
+```
+
+#### Goimport
+
+Make sure you have Go
+
+```
+go get golang.org/x/tools/cmd/goimports
+```
+
+#### Gofumpt
+
+Make sure you have Go
+
+```
+GO111MODULE=on go get mvdan.cc/gofumpt
+```
+
+#### Latexindent.pl
+
+Make sure you have Perl, cmake
+
+```
+$ git clone https://github.com/cmhughes/latexindent.pl
+$ cd latexindent.pl
+$ mkdir build && cd build
+$ cmake ../path-helper-files
+$ sudo make install
+```
+
+Then install wherever perl's package missing 😅
+
+#### Prettier
+
+Make sure you have NodeJS
+
+```
+npm install -g prettier
+```
+
+#### Rustfmt
+
+Make sure you have Rust
+
+```
+$ git clone https://github.com/rust-lang/rustfmt
+$ cd rustfmt
+$ cargo install --path .
+```
