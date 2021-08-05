@@ -1,3 +1,4 @@
+Run ```:TSInstall <language>``` with languages:
 
 - python
 - lua
