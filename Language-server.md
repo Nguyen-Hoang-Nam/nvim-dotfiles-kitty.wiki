@@ -101,8 +101,8 @@ $ ./mvnw clean verify
 
 ``` bash
 export JAR="path/to/eclipse.jdt.ls/org.eclipse.jdt.ls.product/target/repository/plugins/org.eclipse.equinox.launcher_1.6.200.v20210416-2027.jar"
-export GRADLE_HOME=/opt/gradle/gradle-7.1.1
-export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
+export GRADLE_HOME="/opt/gradle/gradle-7.1.1"
+export JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64"
 export JDTLS_CONFIG="path/to/eclipse.jdt.ls/org.eclipse.jdt.ls.product/target/repository/config_linux"
 export WORKSPACE="path/to/java"
 ```
