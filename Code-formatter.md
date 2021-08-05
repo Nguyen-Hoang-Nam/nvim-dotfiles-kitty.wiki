@@ -3,7 +3,7 @@
 Make sure you have Python
 
 ```
-pip install black
+$ pip install black
 ```
 
 #### Stylua
@@ -11,7 +11,7 @@ pip install black
 Make sure you have Rust
 
 ```
-cargo install stylua
+$ cargo install stylua
 ```
 
 #### Goimport
@@ -19,14 +19,14 @@ cargo install stylua
 Make sure you have Go
 
 ```
-go get golang.org/x/tools/cmd/goimports
+$ go get golang.org/x/tools/cmd/goimports
 ```
 
 #### Gofumpt
 
 Make sure you have Go
 
-```
+```bash
 GO111MODULE=on go get mvdan.cc/gofumpt
 ```
 
@@ -49,7 +49,15 @@ Then install wherever perl's package missing 😅
 Make sure you have NodeJS
 
 ```
-npm install -g prettier
+$ npm install -g prettier
+```
+
+#### Prettier-java
+
+Make sure you have Nodejs
+
+```
+$ npm install -g prettier-plugin-java
 ```
 
 #### Rustfmt
