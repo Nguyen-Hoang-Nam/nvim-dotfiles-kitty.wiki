@@ -3,7 +3,7 @@
 Make sure you have NodeJS
 
 ```
-$npm install -g pyright
+$ npm install -g pyright
 ```
 
 #### Sumneko_lua (This fun)
