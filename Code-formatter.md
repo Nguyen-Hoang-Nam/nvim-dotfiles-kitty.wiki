@@ -27,12 +27,12 @@ $ go get golang.org/x/tools/cmd/goimports
 Make sure you have Go
 
 ```bash
-GO111MODULE=on go get mvdan.cc/gofumpt
+go get mvdan.cc/gofumpt
 ```
 
 #### Latexindent.pl
 
-Make sure you have Perl, cmake
+Make sure you have Perl, CMake
 
 ```
 $ git clone https://github.com/cmhughes/latexindent.pl
@@ -54,7 +54,7 @@ $ npm install -g prettier
 
 #### Prettier-java
 
-Make sure you have Nodejs
+Make sure you have NodeJs
 
 ```
 $ npm install -g prettier-plugin-java
@@ -68,4 +68,14 @@ Make sure you have Rust
 $ git clone https://github.com/rust-lang/rustfmt
 $ cd rustfmt
 $ cargo install --path .
+```
+
+#### Hadolint
+
+Make sure you have Haskell, Stack
+
+```bash
+$ git clone https://github.com/hadolint/hadolint
+$ cd hadolint
+$ stack install
 ```
