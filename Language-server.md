@@ -100,8 +100,37 @@ $ ./mvnw clean verify
 ```
 
 ``` bash
-export GRADLE_HOME="/opt/gradle/gradle-7.1.1"
-export WORKSPACE="path/to/java"
+export GRADLE_HOME="/path/to/gradle"
+export WORKSPACE="/path/to/workspace"
+```
+
+Create ```java-lsp.sh``` to run Jdtls
+
+```bash
+#!/usr/bin/env bash
+
+JAR="$XDG_DATA_HOME/lsp/eclipse.jdt.ls/org.eclipse.jdt.ls.product/target/repository/plugins/org.eclipse.equinox.launcher_1.6.200.v20210416-2027.jar"
+
+GRADLE_HOME=/path/to/gradle java \
+    -javaagent:/home/nguyenhoangnam/.local/share/java/dependencies/lombok.jar \ # If you use lombok
+    -Declipse.application=org.eclipse.jdt.ls.core.id1 \
+    -Dosgi.bundles.defaultStartLevel=4 \
+    -Declipse.product=org.eclipse.jdt.ls.core.product \
+    -Dlog.protocol=true \
+    -Dlog.level=ALL \
+    -Xms1g \
+    -Xmx2G \
+    -jar $(echo "$JAR") \
+    -configuration "/path/to/eclipse.jdt.ls/org.eclipse.jdt.ls.product/target/repository/config_linux" \ #
+    -data "/path/to/workspace" \
+    --add-modules=ALL-SYSTEM \
+    --add-opens java.base/java.util=ALL-UNNAMED \
+    --add-opens java.base/java.lang=ALL-UNNAMED
+```
+
+```bash
+$ chmod +x java-lsp.sh
+$ mv java-lsp.sh ~/.local/bin/
 ```
 
 #### Lemminx
@@ -115,3 +144,15 @@ $ ./mvnw clean verify
 ```
 
 Then change path of lemminx in `lua/lsp/xml.lua`
+
+#### Phpactor
+
+Make sure you have PHP7.3+, Composer
+
+```bash
+$ git clone git@github.com:phpactor/phpactor
+$ cd phpactor
+$ composer install
+$ cd /usr/local/bin
+$ sudo ln -s /path/to/phpactor/bin/phpactor phpactor
+```
