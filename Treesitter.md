@@ -1,21 +1,22 @@
 Run ```:TSInstall <language>``` with languages:
 
-- python
-- lua
-- go
-- jsdoc
-- php
-- latex
-- css
-- regex
-- svelte
-- c
 - bash
-- yaml
-- html
-- tsx
+- c
+- css
 - dockerfile
+- go
+- gomod
+- html
+- java
+- javascript
+- jsdoc
+- latex
+- lua
+- php
+- python
+- regex
 - rust
 - toml
-- javascript
-- java
+- tsx
+- typescript
+- yaml
