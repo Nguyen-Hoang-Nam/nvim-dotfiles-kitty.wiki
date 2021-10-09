@@ -15,7 +15,7 @@ Check [this](https://github.com/sumneko/lua-language-server/wiki/Build-and-Run-(
 Make sure you have Go
 
 ```bash
-GO111MODULE=on go get golang.org/x/tools/gopls@latest
+go get golang.org/x/tools/gopls@latest
 ```
 
 #### Texlab
