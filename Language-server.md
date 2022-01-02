@@ -1,3 +1,5 @@
+Find more in [Nvim-Lspconfig](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
+
 #### Pyright
 
 Make sure you have NodeJS
