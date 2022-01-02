@@ -69,13 +69,3 @@ git clone https://github.com/rust-lang/rustfmt
 cd rustfmt
 cargo install --path .
 ```
-
-#### Hadolint
-
-Make sure you have Haskell, Stack
-
-```bash
-git clone https://github.com/hadolint/hadolint
-cd hadolint
-stack install
-```
