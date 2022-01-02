@@ -7,6 +7,7 @@ Run ```:TSInstall <language>``` with languages:
 - dockerfile
 - go
 - gomod
+- haskell
 - html
 - http
 - java
