@@ -3,6 +3,7 @@ Run ```:TSInstall <language>``` with languages:
 - bash
 - c
 - css
+- dart
 - dockerfile
 - go
 - gomod
@@ -17,6 +18,8 @@ Run ```:TSInstall <language>``` with languages:
 - python
 - regex
 - rust
+- scala
+- svelte
 - toml
 - tsx
 - typescript
