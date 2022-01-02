@@ -3,7 +3,7 @@
 Make sure you have Python
 
 ```
-$ pip install black
+pip install black
 ```
 
 #### Stylua
@@ -11,7 +11,7 @@ $ pip install black
 Make sure you have Rust
 
 ```
-$ cargo install stylua
+cargo install stylua
 ```
 
 #### Goimport
@@ -19,7 +19,7 @@ $ cargo install stylua
 Make sure you have Go
 
 ```
-$ go get golang.org/x/tools/cmd/goimports
+go get golang.org/x/tools/cmd/goimports
 ```
 
 #### Gofumpt
@@ -35,11 +35,11 @@ go get mvdan.cc/gofumpt
 Make sure you have Perl, CMake
 
 ```
-$ git clone https://github.com/cmhughes/latexindent.pl
-$ cd latexindent.pl
-$ mkdir build && cd build
-$ cmake ../path-helper-files
-$ sudo make install
+git clone https://github.com/cmhughes/latexindent.pl
+cd latexindent.pl
+mkdir build && cd build
+cmake ../path-helper-files
+sudo make install
 ```
 
 Then install wherever perl's package missing 😅
@@ -49,7 +49,7 @@ Then install wherever perl's package missing 😅
 Make sure you have NodeJS
 
 ```
-$ npm install -g prettier
+npm install -g prettier
 ```
 
 #### Prettier-java
@@ -57,7 +57,7 @@ $ npm install -g prettier
 Make sure you have NodeJs
 
 ```
-$ npm install -g prettier-plugin-java
+npm install -g prettier-plugin-java
 ```
 
 #### Rustfmt
@@ -65,9 +65,9 @@ $ npm install -g prettier-plugin-java
 Make sure you have Rust
 
 ```
-$ git clone https://github.com/rust-lang/rustfmt
-$ cd rustfmt
-$ cargo install --path .
+git clone https://github.com/rust-lang/rustfmt
+cd rustfmt
+cargo install --path .
 ```
 
 #### Hadolint
@@ -75,7 +75,7 @@ $ cargo install --path .
 Make sure you have Haskell, Stack
 
 ```bash
-$ git clone https://github.com/hadolint/hadolint
-$ cd hadolint
-$ stack install
+git clone https://github.com/hadolint/hadolint
+cd hadolint
+stack install
 ```
