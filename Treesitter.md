@@ -1,3 +1,5 @@
+Find more in [Nvim-Treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
+
 Run ```:TSInstall <language>``` with languages:
 
 - bash
