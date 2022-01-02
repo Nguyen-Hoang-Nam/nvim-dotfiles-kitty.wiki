@@ -7,6 +7,7 @@ Run ```:TSInstall <language>``` with languages:
 - go
 - gomod
 - html
+- http
 - java
 - javascript
 - jsdoc
