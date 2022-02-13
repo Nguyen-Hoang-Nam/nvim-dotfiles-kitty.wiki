@@ -1,9 +1,11 @@
 Find more in [Nvim-Treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
 
-Run ```:TSInstall <language>``` with languages:
+Run ```:TSInstall <language>``` with these languages:
 
 - bash
 - c
+- cmake
+- cpp
 - css
 - dart
 - dockerfile
@@ -14,9 +16,12 @@ Run ```:TSInstall <language>``` with languages:
 - http
 - java
 - javascript
+- json
 - jsdoc
 - latex
 - lua
+- make
+- markdown
 - php
 - python
 - regex
@@ -27,3 +32,4 @@ Run ```:TSInstall <language>``` with languages:
 - tsx
 - typescript
 - yaml
+- zig
