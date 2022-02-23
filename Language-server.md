@@ -5,7 +5,7 @@ Find more in [Nvim-Lspconfig](https://github.com/neovim/nvim-lspconfig/blob/mast
 Make sure you have NodeJS
 
 ```
-$ npm install -g pyright
+npm install -g pyright
 ```
 
 #### Sumneko_lua (This fun)
@@ -25,7 +25,7 @@ go get golang.org/x/tools/gopls@latest
 Make sure you have Rust
 
 ```
-$ cargo install --git https://github.com/latex-lsp/texlab.git --locked
+cargo install --git https://github.com/latex-lsp/texlab.git --locked
 ```
 
 #### Cssls
@@ -33,7 +33,7 @@ $ cargo install --git https://github.com/latex-lsp/texlab.git --locked
 Make sure you have Nodejs
 
 ```
-$ npm i -g vscode-langservers-extracted
+npm i -g vscode-langservers-extracted
 ```
 
 #### Svelte
@@ -41,7 +41,7 @@ $ npm i -g vscode-langservers-extracted
 Make sure you have NodeJS
 
 ```
-$ npm install -g svelte-language-server
+npm install -g svelte-language-server
 ```
 
 #### Yamlls
@@ -49,7 +49,7 @@ $ npm install -g svelte-language-server
 Make sure you have NodeJS
 
 ```
-$ npm install -g yaml-language-server
+npm install -g yaml-language-server
 ```
 
 #### Html
@@ -57,7 +57,7 @@ $ npm install -g yaml-language-server
 Make sure you have NodeJS
 
 ```
-$ npm i -g vscode-langservers-extracted
+npm i -g vscode-langservers-extracted
 ```
 
 #### Tsserver
@@ -65,7 +65,7 @@ $ npm i -g vscode-langservers-extracted
 Make sure you have NodeJS
 
 ```
-$ npm install -g typescript typescript-language-server
+npm install -g typescript typescript-language-server
 ```
 
 #### Dockerls
@@ -73,14 +73,14 @@ $ npm install -g typescript typescript-language-server
 Make sure you have NodeJS
 
 ```
-$ npm install -g dockerfile-language-server-nodejs
+npm install -g dockerfile-language-server-nodejs
 ```
 
 #### Rust_analyzer
 
 ```
-$ curl -L https://github.com/rust-analyzer/rust-analyzer/releases/latest/download/rust-analyzer-x86_64-unknown-linux-gnu.gz | gunzip -c - > ~/.local/bin/rust-analyzer
-$ chmod +x ~/.local/bin/rust-analyzer
+curl -L https://github.com/rust-analyzer/rust-analyzer/releases/latest/download/rust-analyzer-x86_64-unknown-linux-gnu.gz | gunzip -c - > ~/.local/bin/rust-analyzer
+chmod +x ~/.local/bin/rust-analyzer
 ```
 
 #### EFM
@@ -88,7 +88,7 @@ $ chmod +x ~/.local/bin/rust-analyzer
 Make sure you have Go
 
 ```
-$ go get github.com/mattn/efm-langserver
+go get github.com/mattn/efm-langserver
 ```
 
 #### Jdtls
@@ -96,9 +96,9 @@ $ go get github.com/mattn/efm-langserver
 Make sure you have Java 11, Maven (maybe Grandle)
 
 ```
-$ git clone https://github.com/eclipse/eclipse.jdt.ls.git
-$ cd eclipse.jdt.ls
-$ ./mvnw clean verify
+git clone https://github.com/eclipse/eclipse.jdt.ls.git
+cd eclipse.jdt.ls
+./mvnw clean verify
 ```
 
 ``` bash
@@ -131,8 +131,8 @@ GRADLE_HOME=/path/to/gradle java \
 ```
 
 ```bash
-$ chmod +x java-lsp.sh
-$ mv java-lsp.sh ~/.local/bin/
+chmod +x java-lsp.sh
+mv java-lsp.sh ~/.local/bin/
 ```
 
 #### Lemminx
@@ -140,9 +140,9 @@ $ mv java-lsp.sh ~/.local/bin/
 Make sure you have Java 11, Maven (maybe Grandle)
 
 ```
-$ git clone https://github.com/eclipse/lemminx.git
-$ cd lemminx
-$ ./mvnw clean verify
+git clone https://github.com/eclipse/lemminx.git
+cd lemminx
+./mvnw clean verify
 ```
 
 Then change path of lemminx in `lua/lsp/xml.lua`
@@ -152,9 +152,9 @@ Then change path of lemminx in `lua/lsp/xml.lua`
 Make sure you have PHP7.3+, Composer
 
 ```bash
-$ git clone git@github.com:phpactor/phpactor
-$ cd phpactor
-$ composer install
-$ cd /usr/local/bin
-$ sudo ln -s /path/to/phpactor/bin/phpactor phpactor
+git clone git@github.com:phpactor/phpactor
+cd phpactor
+composer install
+cd /usr/local/bin
+sudo ln -s /path/to/phpactor/bin/phpactor phpactor
 ```
