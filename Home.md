@@ -1,1 +1,1 @@
-Hello
+Neovim + Kitty = ❤️
