@@ -2,56 +2,56 @@ This list is a current commit of plugins that I use in my machine. I don't guara
 
 Read [this](https://neovim.io/doc/user/usr_05.html#plugin) to install plugin manually.
 
-| Plugin                                                                                          | Last updated |
-| ----------------------------------------------------------------------------------------------- | ------------ |
-| [aerial](https://github.com/stevearc/aerial.nvim)                                               | Aug 23 2022  |
-| [auto-session](https://github.com/rmagatti/auto-session)                                        | Aug 10 2022  |
-| [bufferline.nvim](https://github.com/akinsho/bufferline.nvim)                                   | Aug 25 2022  |
-| [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline)                                           | Aug 05 2022  |
-| [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp)                                         | May 16 2022  |
-| [cmp-nvim-lsp-signature-help](https://github.com/hrsh7th/cmp-nvim-lsp-signature-help)           | Aug 20 2022  |
-| [cmp-path](https://github.com/hrsh7th/cmp-path)                                                 | Jul 26 2022  |
-| [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip)                                      | May 02 2022  |
-| [diffview.nvim](https://github.com/sindrets/diffview.nvim)                                      | Aug 21 2022  |
-| [fidget.nvim](https://github.com/j-hui/fidget.nvim)                                             | Jul 25 2022  |
-| [find-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim)                           | Jul 01 2022  |
-| [friendly-snippets](https://github.com/rafamadriz/friendly-snippets)                            | Aug 18 2022  |
-| [git-conflict](https://github.com/akinsho/git-conflict.nvim)                                    | Aug 16 2022  |
-| [git-utils.nvim](https://github.com/Nguyen-Hoang-Nam/git-utils.nvim)                            |              |
-| [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim)                                     | Aug 22 2022  |
-| [goto-preview](https://github.com/rmagatti/goto-preview)                                        | Jul 19 2022  |
-| [hologram.nvim](https://github.com/Nguyen-Hoang-Nam/hologram.nvim)                              | Jul 03 2022  |
-| [indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim)                 | Jul 27 2022  |
-| [LuaSnip](https://github.com/L3MON4D3/LuaSnip)                                                  | Aug 25 2022  |
-| [nui](https://github.com/MunifTanjim/nui.nvim)                                                  | Aug 25 2022  |
-| [nvim-autopair](https://github.com/windwp/nvim-autopairs)                                       | Aug 19 2022  |
-| [nvim-biscuits](https://github.com/code-biscuits/nvim-biscuits)                                 | Aug 17 2022  |
-| [nvim-cmp](https://github.com/hrsh7th/nvim-cmp)                                                 | Aug 23 2022  |
-| [nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua)                            | Apr 20 2020  |
-| [nvim-dap](https://github.com/mfussenegger/nvim-dap)                                            | Aug 24 2022  |
-| [nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui)                                          | Aug 02 2022  |
-| [nvim-dap-virtual-text](https://github.com/theHamsta/nvim-dap-virtual-text)                     | Aug 05 2021  |
-| [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls)                                        | Aug 18 2022  |
-| [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)                                      | Aug 26 2022  |
-| [nvim-mini-file-icons](https://github.com/Nguyen-Hoang-Nam/nvim-mini-file-icons)                | Jul 09 2022  |
-| [nvim-navic](https://github.com/SmiteshP/nvim-navic)                                            | Jul 17 2022  |
-| [nvim-notify](https://github.com/rcarriga/nvim-notify)                                          | Aug 24 2022  |
-| [nvim-scrollbar](https://github.com/petertriho/nvim-scrollbar)                                  | Jul 11 2022  |
-| [nvim-scrollview](https://github.com/dstein64/nvim-scrollview)                                  | Aug 18 2022  |
-| [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)                           | Aug 01 2022  |
-| [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag)                                    | Aug 11 2022  |
-| [nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring) | Aug 26 2022  |
-| [nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow)                                      | Aug 10 2022  |
-| [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo)                                            | Aug 21 2022  |
-| [plenary.nvim](https://github.com/nvim-lua/plenary.nvim)                                        | Aug 26 2022  |
-| [sqls.nvim](https://github.com/nanotee/sqls.nvim)                                               | Jul 08 2022  |
-| [rest.nvim](https://github.com/NTBBloodbath/rest.nvim)                                          | Aug 22 2022  |
-| [tabout.nvim](https://github.com/abecodes/tabout.nvim)                                          | May 07 2022  |
-| [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim)        | Aug 11 2022  |
-| [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim/tree/30e2dc5232d0dd63709ef8b44a5d6184005e8602)                              |
-| [telescope-ui-select.nvim](https://github.com/nvim-telescope/telescope-ui-select.nvim)          | Apr 30 2022  |
-| [todo-comments.nvim](https://github.com/folke/todo-comments.nvim)                               | Jan 19 2022  |
-| [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)                                   | Aug 15 2022  |
-| [vim-test](https://github.com/vim-test/vim-test)                                                | Aug 25 2022  |
-| [vim-ultest](https://github.com/rcarriga/vim-ultest)                                            | Jun 18 2022  |
-| [yanil](https://github.com/Nguyen-Hoang-Nam/yanil/tree/customize-ui)                            |              |
+| Plugin                                                                                          |
+| ----------------------------------------------------------------------------------------------- |
+| [aerial](https://github.com/stevearc/aerial.nvim/tree/f7d6ca898b32f00c29037d399ab6bba77b2a2ad9) |
+| [auto-session](https://github.com/rmagatti/auto-session/tree/9c302e01ebb474f9b19998488060d9f110ef75c5) |
+| [bufferline.nvim](https://github.com/akinsho/bufferline.nvim/tree/a703bb919aeb436eaa83bcbefdac51fbb92b4c74) |
+| [cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline/tree/c66c379915d68fb52ad5ad1195cdd4265a95ef1e) |
+| [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp/tree/affe808a5c56b71630f17aa7c38e15c59fd648a8) |
+| [cmp-nvim-lsp-signature-help](https://github.com/hrsh7th/cmp-nvim-lsp-signature-help/tree/3dd40097196bdffe5f868d5dddcc0aa146ae41eb) |
+| [cmp-path](https://github.com/hrsh7th/cmp-path/tree/447c87cdd6e6d6a1d2488b1d43108bfa217f56e1) |
+| [cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip/tree/a9de941bcbda508d0a45d28ae366bb3f08db2e36) |
+| [diffview.nvim](https://github.com/sindrets/diffview.nvim/tree/387098ddc683cc93495da9e5501373db187ada3b) |
+| [fidget.nvim](https://github.com/j-hui/fidget.nvim/tree/492492e7d50452a9ace8346d31f6d6da40439f0e) |
+| [find-cmdline.nvim](https://github.com/VonHeikemen/fine-cmdline.nvim/tree/ead2b85e455eacde10469a8fcf1a717822d2bb9a) |
+| [friendly-snippets](https://github.com/rafamadriz/friendly-snippets/tree/22a99756492a340c161ab122b0ded90ab115a1b3) |
+| [git-conflict](https://github.com/akinsho/git-conflict.nvim/tree/0f87781ad92957a5354197baed9a6ace56332aa7) |
+| [git-utils.nvim](https://github.com/Nguyen-Hoang-Nam/git-utils.nvim/tree/577286240be0901504460ac3e6d703a879b08dec) |
+| [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim/tree/231fa923fbc2797eef92b24860ab882cebf645b2) |
+| [goto-preview](https://github.com/rmagatti/goto-preview/tree/a5af27cff485b325f0ef2dcdf55ae51faed05cba) |
+| [hologram.nvim](https://github.com/Nguyen-Hoang-Nam/hologram.nvim/tree/9e4b9fffcf1fed869f13a82fba4556871b50c080) |
+| [indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim/tree/db7cbcb40cc00fc5d6074d7569fb37197705e7f6) |
+| [LuaSnip](https://github.com/L3MON4D3/LuaSnip/tree/85daa472e352941c3ba0fd3c1e891b93dec8168a) |
+| [nui](https://github.com/MunifTanjim/nui.nvim/tree/e9889bbd9919544697d497537acacd9c67d0de99) |
+| [nvim-autopair](https://github.com/windwp/nvim-autopairs/tree/14cc2a4fc6243152ba085cc2059834113496c60a) |
+| [nvim-biscuits](https://github.com/code-biscuits/nvim-biscuits/tree/5257ea28f377bc6ec0371f9bcbafdd4c6306199a) |
+| [nvim-cmp](https://github.com/hrsh7th/nvim-cmp/tree/913eb8599816b0b71fe959693080917d8063b26a) |
+| [nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua/tree/36c610a9717cc9ec426a07c8e6bf3b3abcb139d6) |
+| [nvim-dap](https://github.com/mfussenegger/nvim-dap/tree/2cfd77058dbafc7134bf3555c398d26d399e0623) |
+| [nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui/tree/ebebd429f88bcf656d4c78dec201a8be73a76156) |
+| [nvim-dap-virtual-text](https://github.com/theHamsta/nvim-dap-virtual-text/tree/2971ce3e89b1711cc26e27f73d3f854b559a77d4) |
+| [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls/tree/774a7714f9dcdfaa8d6d86831809ab941b2b7f26) |
+| [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig/tree/51775b12cfbf1b6462c7b13cd020cc09e6767aea) |
+| [nvim-mini-file-icons](https://github.com/Nguyen-Hoang-Nam/nvim-mini-file-icons/tree/dfe9e15ae5b26f128244bfc1f3f1e2bc6b4f3e18) |
+| [nvim-navic](https://github.com/SmiteshP/nvim-navic/tree/202312e93869213c574d200a40eafeff4b4caec2) |
+| [nvim-notify](https://github.com/rcarriga/nvim-notify/tree/7076ce8e8f042e193668b7ac67f776858df5206b) |
+| [nvim-scrollbar](https://github.com/petertriho/nvim-scrollbar/tree/ce0df6954a69d61315452f23f427566dc1e937ae) |
+| [nvim-scrollview](https://github.com/dstein64/nvim-scrollview/tree/d03d1e305306b8b6927d63182384be0831fa3831) |
+| [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/tree/8689f61270c1b80131b0e7bea56d5df70766a06f) |
+| [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag/tree/fdefe46c6807441460f11f11a167a2baf8e4534b) |
+| [nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring/tree/4d3a68c41a53add8804f471fcc49bb398fe8de08) |
+| [nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow/tree/fad8badcd9baa4deb2cf2a5376ab412a1ba41797) |
+| [nvim-ufo](https://github.com/kevinhwang91/nvim-ufo/tree/e40b2575ce1574985d1807b51d1a855f5d395cc9) |
+| [plenary.nvim](https://github.com/nvim-lua/plenary.nvim/tree/62dc2a7acd2fb2581871a36c1743b29e26c60390) |
+| [sqls.nvim](https://github.com/nanotee/sqls.nvim/tree/a0048b7018c99b68456f91b4aa42ce288f0c0774) |
+| [rest.nvim](https://github.com/rest-nvim/rest.nvim/tree/33e91991efcf0ee89fa72f3fd2b3d6303cb3485e)  |
+| [tabout.nvim](https://github.com/abecodes/tabout.nvim/tree/be655cc7ce0f5d6d24eeaf8b36e82693fd2facca) |
+| [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim/tree/65c0ee3d4bb9cb696e262bca1ea5e9af3938fc90) |
+| [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim/tree/30e2dc5232d0dd63709ef8b44a5d6184005e8602) |
+| [telescope-ui-select.nvim](https://github.com/nvim-telescope/telescope-ui-select.nvim/tree/62ea5e58c7bbe191297b983a9e7e89420f581369) |
+| [todo-comments.nvim](https://github.com/folke/todo-comments.nvim/tree/02eb3019786d9083b93ab9457761899680c6f3ec) |
+| [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim/tree/e1e159c1b2075cfe9803dfdc521d028e48f6c1a4) |
+| [vim-test](https://github.com/vim-test/vim-test/tree/b2b77237253f96f59f2911712df5e178ddfe265c) |
+| [vim-ultest](https://github.com/rcarriga/vim-ultest/tree/c93eb128332f8245776b753407ab6c4432c4c556) |
+| [yanil](https://github.com/Nguyen-Hoang-Nam/yanil/tree/9ddf5149a9e70e63e520edf975c652f96d4fc1e8) |
