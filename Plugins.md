@@ -48,7 +48,7 @@ Read [this](https://neovim.io/doc/user/usr_05.html#plugin) to install plugin man
 | [rest.nvim](https://github.com/NTBBloodbath/rest.nvim)                                          | Aug 22 2022  |
 | [tabout.nvim](https://github.com/abecodes/tabout.nvim)                                          | May 07 2022  |
 | [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim)        | Aug 11 2022  |
-| [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)                              | Aug 26 2022  |
+| [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim/tree/30e2dc5232d0dd63709ef8b44a5d6184005e8602)                              |
 | [telescope-ui-select.nvim](https://github.com/nvim-telescope/telescope-ui-select.nvim)          | Apr 30 2022  |
 | [todo-comments.nvim](https://github.com/folke/todo-comments.nvim)                               | Jan 19 2022  |
 | [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)                                   | Aug 15 2022  |
