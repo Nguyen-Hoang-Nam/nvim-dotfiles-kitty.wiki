@@ -21,7 +21,7 @@ font_size 16
 cursor #6796E6
 ```
 
-# LSP, Treesitter, Linter, Formatter, Debugger
+# LSP, Treesitter, Linter, Formatter, Debugger, Test
 
 To use these feature for specific language, check [Wiki](https://github.com/Nguyen-Hoang-Nam/nvim-dotfiles-kitty/wiki)
 
