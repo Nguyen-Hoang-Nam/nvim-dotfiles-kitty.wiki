@@ -87,3 +87,21 @@ These mapping use to go to previous.
 | \[t             | Go to previous failed test  |
 | \[x             | Go to previous function     |
 | \[[             | Go to previous jump list    |
+
+# Other
+
+| Key             | Description           |
+| --------------- | --------------------- |
+| &lt;Leader&gt;g | Toggle git hover      |
+| &lt;Leader&gt;n | Show floating Cmdline |
+| &lt;Leader&gt;t | Toggle test           |
+| &lt;Leader&gt;z | Preview definition    |
+| jk              | Insert to normal      |
+| gh              | Go to left window     |
+| gj              | Go to above window    |
+| gk              | Go to below window    |
+| gl              | Go to right window    |
+| cj              | Go to above change    |
+| ck              | Go to below change    |
+| cb              | Go to both change     |
+| c0              | Go to none change     |
