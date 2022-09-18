@@ -1,8 +1,8 @@
-## Leader
+# Leader
 
 These mappings use for plugins.
 
-### DAP
+## DAP
 
 | Key             | Description                 |
 | --------------- | --------------------------- |
@@ -13,7 +13,7 @@ These mappings use for plugins.
 | &lt;Leader&gt;4 | Step out                    |
 | &lt;Leader&gt;9 | Scope information           |
 
-### LSP
+## LSP
 
 | Key             | Description                 |
 | --------------- | --------------------------- |
@@ -23,7 +23,7 @@ These mappings use for plugins.
 | &lt;Leader&gt;m | Format code                 |
 | &lt;Leader&gt;r | Rename                      |
 
-### Telescope
+## Telescope
 
 | Key             | Description                 |
 | --------------- | --------------------------- |
@@ -33,13 +33,13 @@ These mappings use for plugins.
 | &lt;Leader&gt;p | Search file                 |
 | &lt;Leader&gt;u | Search text in project      |
 
-### Biscuit
+## Biscuit
 
 | Key             | Description                 |
 | --------------- | --------------------------- |
 | &lt;Leader&gt;b | Toggle biscuit              |
 
-### Mimic vscode
+## Mimic vscode
 
 | Key             | Description                 |
 | --------------- | --------------------------- |
