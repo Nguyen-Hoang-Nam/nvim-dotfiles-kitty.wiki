@@ -105,3 +105,6 @@ These mapping use to go to previous.
 | ck              | Go to below change    |
 | cb              | Go to both change     |
 | c0              | Go to none change     |
+| &lt;M-j&gt;     | Select next telescope |
+| &lt;M-k&gt;     | Select previous telescope |
+| &lt;M-q&gt;     | Close telescope       |
