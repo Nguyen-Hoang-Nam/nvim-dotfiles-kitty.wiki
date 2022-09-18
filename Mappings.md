@@ -47,9 +47,9 @@ These mappings use for plugins.
 | &lt;Leader&gt;w | Delete current buffer       |
 | &lt;Leader&gt;/ | Toggle comment              |
 
-## Shift
+# Shift
 
-These mappings use to open a new window or a new buffer.
+These mappings use to toggle a new window or a new buffer.
 
 | Key             | Description                 |
 | --------------- | --------------------------- |
@@ -60,10 +60,30 @@ These mappings use to open a new window or a new buffer.
 | &lt;M-s&gt;     | Toggle SQL Tab              |
 | &lt;M-x&gt;     | Toggle Symbol sidebar       |
 
-## ]
+# ]
 
 These mappings use to go to next.
 
-## [
+| Key             | Description                 |
+| --------------- | --------------------------- |
+| \]d             | Go to next diagnostic       |
+| \]b             | Go to next Buffer           |
+| \]g             | Go to next Git conflict     |
+| \]q             | Go to next Tab              |
+| \]t             | Go to next failed test      |
+| \]x             | Go to next function         |
+| \]]             | Go to next jump list        |
+
+# [
 
 These mapping use to go to previous.
+
+| Key             | Description                 |
+| --------------- | --------------------------- |
+| \[d             | Go to previous diagnostic   |
+| \[b             | Go to previous Buffer       |
+| \[g             | Go to previous Git conflict |
+| \[q             | Go to previous Tab          |
+| \[t             | Go to previous failed test  |
+| \[x             | Go to previous function     |
+| \[[             | Go to previous jump list    |
