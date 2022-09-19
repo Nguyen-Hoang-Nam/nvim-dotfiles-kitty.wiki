@@ -33,7 +33,7 @@ Read [this](https://neovim.io/doc/user/usr_05.html#plugin) to install plugin man
 | [nvim-dap-virtual-text](https://github.com/theHamsta/nvim-dap-virtual-text/tree/2971ce3e89b1711cc26e27f73d3f854b559a77d4) |
 | [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls/tree/774a7714f9dcdfaa8d6d86831809ab941b2b7f26) |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig/tree/51775b12cfbf1b6462c7b13cd020cc09e6767aea) |
-| [nvim-mini-file-icons](https://github.com/Nguyen-Hoang-Nam/nvim-mini-file-icons/tree/dfe9e15ae5b26f128244bfc1f3f1e2bc6b4f3e18) |
+| [nvim-mini-file-icons](https://github.com/Nguyen-Hoang-Nam/nvim-mini-file-icons/tree/18aaa2d06d969c744be4a76a69d164ba1ce5f7f5) |
 | [nvim-navic](https://github.com/SmiteshP/nvim-navic/tree/202312e93869213c574d200a40eafeff4b4caec2) |
 | [nvim-notify](https://github.com/rcarriga/nvim-notify/tree/7076ce8e8f042e193668b7ac67f776858df5206b) |
 | [nvim-scrollbar](https://github.com/petertriho/nvim-scrollbar/tree/ce0df6954a69d61315452f23f427566dc1e937ae) |
